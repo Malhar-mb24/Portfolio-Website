@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f11"/>
+      <stop offset="100%" stop-color="#070a09"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#d6e0e6" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect x="44" y="44" width="1112" height="662" rx="10" fill="none" stroke="#c4cdd4" stroke-opacity="0.18"/>
+  <rect x="84" y="96" width="290" height="32" rx="4" fill="#3ef7b4" fill-opacity="0.12" stroke="#3ef7b4" stroke-opacity="0.4"/>
+  <text x="100" y="117" fill="#3ef7b4" font-family="monospace" font-size="14" letter-spacing="2">PLACEHOLDER // 01 GYMZILLA</text>
+  <text x="84" y="210" fill="#eef3f5" font-family="sans-serif" font-size="56" font-weight="600">GymZilla</text>
+  <text x="84" y="256" fill="#a4b0b6" font-family="monospace" font-size="18">SCREENSHOT MISSING — REPLACE WITH ACTUAL UI CAPTURE</text>
+  <line x1="84" y1="305" x2="1116" y2="305" stroke="#d6e0e6" stroke-opacity="0.14"/>
+  <rect x="84" y="345" width="320" height="250" rx="6" fill="#101518" stroke="#d6e0e6" stroke-opacity="0.14"/>
+  <rect x="440" y="345" width="320" height="250" rx="6" fill="#101518" stroke="#d6e0e6" stroke-opacity="0.14"/>
+  <rect x="796" y="345" width="320" height="250" rx="6" fill="#101518" stroke="#d6e0e6" stroke-opacity="0.14"/>
+  <text x="110" y="392" fill="#3ef7b4" font-family="monospace" font-size="13">MODULE 01</text>
+  <text x="110" y="424" fill="#eef3f5" font-family="sans-serif" font-size="22">Member Registration</text>
+  <text x="110" y="454" fill="#6e7a80" font-family="monospace" font-size="14">Memberships &amp; Attendance</text>
+  <text x="466" y="392" fill="#3ef7b4" font-family="monospace" font-size="13">MODULE 02</text>
+  <text x="466" y="424" fill="#eef3f5" font-family="sans-serif" font-size="22">REST APIs &amp; Validation</text>
+  <text x="466" y="454" fill="#6e7a80" font-family="monospace" font-size="14">Payments &amp; Query Optimization</text>
+  <text x="822" y="392" fill="#3ef7b4" font-family="monospace" font-size="13">MODULE 03</text>
+  <text x="822" y="424" fill="#eef3f5" font-family="sans-serif" font-size="22">NoSQL Data Modeling</text>
+  <text x="822" y="454" fill="#6e7a80" font-family="monospace" font-size="14">MongoDB + Backup Workflows</text>
+  <text x="84" y="666" fill="#6e7a80" font-family="monospace" font-size="14">public/images/projects/gymzilla-placeholder.svg</text>
+</svg>

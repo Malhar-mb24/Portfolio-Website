@@ -1,0 +1,160 @@
+.shared-layout {
+  position: relative;
+  min-height: var(--vh);
+  width: 100%;
+}
+
+.shared-page-view {
+  position: relative;
+  z-index: 2;
+}
+
+.page-shell {
+  width: 100%;
+  padding-top: clamp(6.5rem, 11vw, 8.5rem);
+  padding-bottom: clamp(4rem, 7vw, 6rem);
+}
+
+/* Shared Subpage Footer */
+.site-footer {
+  margin-inline: auto;
+  padding-top: clamp(3.5rem, 6vw, 5rem);
+  padding-bottom: clamp(3rem, 5vw, 4.5rem);
+  border-top: 1px solid var(--hairline-silver);
+  position: relative;
+  z-index: 2;
+}
+
+.site-footer-top {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 4vw, 3rem);
+  padding-bottom: var(--space-8);
+  border-bottom: 1px solid var(--hairline-silver);
+}
+
+@media only screen and (min-width: 768px) {
+  .site-footer-top {
+    grid-template-columns: 1.4fr 0.8fr 1.2fr;
+    align-items: start;
+  }
+}
+
+.site-footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.site-footer-name {
+  margin: var(--space-2) 0 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--chrome-highlight);
+}
+
+.site-footer-role {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.site-footer-nav h4,
+.site-footer-links h4 {
+  margin: 0 0 var(--space-3);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--metallic-grey);
+}
+
+.site-footer-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: var(--text-sm);
+}
+
+.site-footer-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.site-footer-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-block: 0.5rem;
+  border-bottom: 1px solid var(--hairline-silver);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  transition: color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.site-footer-link:hover {
+  color: var(--accent-primary);
+  border-bottom-color: rgba(var(--accent-primary-rgb), 0.42);
+}
+
+.site-footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-5);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--metallic-grey);
+}
+
+/* Back-to-top button toggled by jQuery scroll observer */
+.back-to-top-btn {
+  position: fixed;
+  right: max(1rem, 2.5vw);
+  bottom: 1.5rem;
+  z-index: 90;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--hairline-silver);
+  background-color: var(--bg-glass-strong);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: var(--chrome-highlight);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition: opacity var(--transition-fast),
+    transform var(--transition-fast), border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.back-to-top-btn.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.back-to-top-btn:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+@media only screen and (min-width: 768px) {
+  .back-to-top-btn {
+    bottom: 5.5rem;
+  }
+}

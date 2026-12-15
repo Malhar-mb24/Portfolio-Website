@@ -1,0 +1,202 @@
+.about-section {
+  position: relative;
+  width: 100%;
+  padding-block: clamp(5rem, 10vw, 8.5rem);
+  z-index: 12;
+  opacity: 1;
+}
+
+.about-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.about-me {
+  width: 100%;
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.about-top-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.about-meta-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.22rem 0.6rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--hairline-silver);
+  background-color: rgba(241, 245, 248, 0.03);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--metallic-grey);
+}
+
+.about-heading {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: clamp(1.9rem, 3.8vw, 3.15rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: var(--chrome-highlight);
+}
+
+.about-heading span {
+  color: var(--accent-primary);
+}
+
+/* Editorial Text Block with Metallic Hairline Separators */
+.about-copy-panel {
+  padding-block: var(--space-5);
+  border-top: 1px solid var(--hairline-silver);
+  border-bottom: 1px solid var(--hairline-silver);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.about-lead {
+  margin: 0;
+  font-size: clamp(1.05rem, 1.45vw, 1.25rem);
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--text-primary);
+}
+
+.about-body {
+  margin: 0;
+  font-size: clamp(0.92rem, 1.1vw, 1rem);
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.about-education {
+  padding: var(--space-3) 0 var(--space-3) var(--space-4);
+  border-left: 2px solid var(--accent-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.about-education-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.about-education-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+}
+
+.about-education-year {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--chrome-silver);
+}
+
+.about-education h3 {
+  margin: 0;
+  font-size: clamp(1rem, 1.35vw, 1.15rem);
+  font-weight: 600;
+  color: var(--chrome-highlight);
+}
+
+.about-education p {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+/* Editorial 3-Column Pillars with Hairline Dividers */
+.about-pillars {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  padding-top: var(--space-2);
+}
+
+.about-pillar {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--hairline-silver);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  transition: border-color var(--transition-fast);
+}
+
+@media (hover: hover) {
+  .about-pillar:hover {
+    border-top-color: var(--accent-primary);
+  }
+}
+
+.about-pillar-head {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.about-pillar-code {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--accent-primary);
+}
+
+.about-pillar-head h3 {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--chrome-highlight);
+}
+
+.about-pillar p {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+@media only screen and (min-width: 700px) {
+  .about-pillars {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media only screen and (min-width: 1025px) {
+  .about-section {
+    min-height: var(--vh);
+    display: flex;
+    align-items: center;
+    padding-block: clamp(5rem, 8vh, 7rem);
+  }
+
+  .about-container {
+    justify-content: flex-end;
+  }
+
+  .about-me {
+    width: min(640px, 52%);
+    max-width: none;
+  }
+}
